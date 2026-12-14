@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <title>Grupos musculares trabajados</title>
+  <rect width="300" height="300" rx="20" fill="#14181f"/>
+  <circle cx="150" cy="50" r="24" fill="#e0e0e0"/>
+  <rect x="115" y="80" width="70" height="40" rx="10" fill="#ff6b35"/>
+  <rect x="120" y="122" width="60" height="50" rx="8" fill="#1e88e5"/>
+  <rect x="80" y="85" width="30" height="80" rx="12" fill="#2ec4b6"/>
+  <rect x="190" y="85" width="30" height="80" rx="12" fill="#2ec4b6"/>
+  <rect x="122" y="176" width="26" height="95" rx="10" fill="#e0e0e0"/>
+  <rect x="152" y="176" width="26" height="95" rx="10" fill="#e0e0e0"/>
+  <text x="150" y="292" font-family="Arial" font-size="13" fill="#fff" text-anchor="middle">Pecho · Abdomen · Brazos · Piernas</text>
+</svg>
