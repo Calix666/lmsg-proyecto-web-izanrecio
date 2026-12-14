@@ -2,17 +2,73 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <!-- TODO (apartado A): meta viewport, author, keywords, description, application-name y favicon -->
-    <title>Contacto</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Izan Recio">
+    <meta name="keywords" content="contacto, formulario, dudas, gimnasio">
+    <meta name="description" content="Formulario de contacto para enviar dudas y sugerencias sobre entrenamiento.">
+    <meta name="application-name" content="GymLog">
+    <title>GymLog | Contacto</title>
+    <link rel="icon" href="../img/favicon.ico">
+    <!-- Fuentes de Google Fonts: Oswald para títulos y Roboto para el texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&amp;family=Roboto:ital,wght@0,400;0,700;1,400&amp;display=swap">
+    <!-- Iconos de Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="../css/estilos.css">
 </head>
 <body>
-    <!-- TODO: header con logo + nav (igual en todas las páginas, enlaces desde "../") -->
+    <header class="cabecera">
+        <a href="../index.html" class="logo">
+            <img src="../img/logo.svg" alt="Logotipo de GymLog: una barra con discos" width="44" height="44">
+            <span>GymLog</span>
+        </a>
+        <nav>
+            <ul id="menu-principal">
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="sobre-mi.html"><i class="fa-solid fa-user"></i> Sobre mí</a></li>
+                <li class="desplegable">
+                    <a href="contenido.html"><i class="fa-solid fa-dumbbell"></i> Ejercicios <i class="fa-solid fa-caret-down"></i></a>
+                    <ul id="submenu-ejercicios" class="submenu">
+                        <li><a href="contenido.html#tren-superior">Tren superior</a></li>
+                        <li><a href="contenido.html#tren-inferior">Tren inferior</a></li>
+                        <li><a href="contenido.html#tabla-resumen">Tabla resumen</a></li>
+                    </ul>
+                </li>
+                <li><a href="galeria.html"><i class="fa-solid fa-images"></i> Galería</a></li>
+                <li><a href="multimedia.html"><i class="fa-solid fa-photo-film"></i> Multimedia</a></li>
+                <li><a href="contacto.html" class="activo" aria-current="page"><i class="fa-solid fa-envelope"></i> Contacto</a></li>
+                <li><a href="registro.html"><i class="fa-solid fa-user-plus"></i> Registro</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-        <!-- TODO: formulario con fieldset/legend, label, placeholder, texto, email, teléfono con prefijo, radio, checkbox, select con optgroup, textarea, range 0-10 (5), hidden, enviar y reiniciar -->
+        <!-- CONTENIDO -->
     </main>
 
-    <!-- TODO: footer (igual en todas las páginas, con iconos de redes sociales) -->
+    <footer class="pie">
+        <section class="pie-columna">
+            <h2>GymLog</h2>
+            <p>Guía de ejercicios hecha por Izan Recio para el proyecto de Lenguajes de Marcas (DAM1).</p>
+        </section>
+        <section class="pie-columna">
+            <h2>Enlaces</h2>
+            <ul id="pie-enlaces">
+                <li><a href="contenido.html">Ejercicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="terminos.html">Términos y condiciones</a></li>
+            </ul>
+        </section>
+        <section class="pie-columna">
+            <h2>Sígueme</h2>
+            <ul id="pie-redes">
+                <li><a href="https://github.com/Calix666" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a></li>
+                <li><a href="https://www.instagram.com/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                <li><a href="https://www.youtube.com/" target="_blank" rel="noopener"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
+            </ul>
+        </section>
+        <p class="pie-copy">&copy; 2026 GymLog · Imágenes propias salvo que se indique la fuente.</p>
+    </footer>
 </body>
 </html>
