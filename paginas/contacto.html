@@ -44,7 +44,95 @@
     </header>
 
     <main>
-        <!-- CONTENIDO -->
+        <h1>Contacto</h1>
+        <p class="introduccion">
+            ¿Tienes dudas con algún ejercicio? Rellena el formulario o escríbeme a
+            <a href="mailto:contacto@gymlog.es"><i class="fa-solid fa-envelope"></i> contacto@gymlog.es</a>.
+            Los campos con <span class="obligatorio">*</span> son obligatorios.
+        </p>
+
+        <section>
+            <h2>Formulario de contacto</h2>
+            <form action="#" method="post" class="formulario">
+                <!-- Campo oculto: indica desde qué página se envía -->
+                <input type="hidden" name="origen" value="pagina-contacto">
+
+                <fieldset>
+                    <legend>Tus datos</legend>
+                    <div class="campo">
+                        <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej.: Laura Gómez" required>
+                    </div>
+                    <div class="campo">
+                        <label for="correo">Correo electrónico <span class="obligatorio">*</span></label>
+                        <input type="email" id="correo" name="correo" placeholder="nombre@correo.com" required>
+                    </div>
+                    <div class="telefono">
+                        <div class="campo">
+                            <label for="prefijo">Prefijo</label>
+                            <select id="prefijo" name="prefijo">
+                                <option value="+34">+34</option>
+                                <option value="+35">+35</option>
+                                <option value="+36">+36</option>
+                            </select>
+                        </div>
+                        <div class="campo campo-ancho">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="600 000 000">
+                        </div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tu consulta</legend>
+                    <div class="campo">
+                        <span class="etiqueta-grupo">Nivel <span class="obligatorio">*</span></span>
+                        <div class="opciones">
+                            <input type="radio" id="nivel-principiante" name="nivel" value="principiante" required>
+                            <label for="nivel-principiante">Principiante</label>
+                            <input type="radio" id="nivel-intermedio" name="nivel" value="intermedio">
+                            <label for="nivel-intermedio">Intermedio</label>
+                            <input type="radio" id="nivel-avanzado" name="nivel" value="avanzado">
+                            <label for="nivel-avanzado">Avanzado</label>
+                        </div>
+                    </div>
+                    <div class="campo">
+                        <label for="ejercicio">Ejercicio sobre el que preguntas</label>
+                        <select id="ejercicio" name="ejercicio">
+                            <optgroup label="Tren superior">
+                                <option value="press-banca">Press de banca</option>
+                                <option value="dominadas">Dominadas</option>
+                                <option value="press-militar">Press militar</option>
+                                <option value="remo">Remo con barra</option>
+                                <option value="curl">Curl de bíceps</option>
+                            </optgroup>
+                            <optgroup label="Tren inferior">
+                                <option value="sentadilla">Sentadilla</option>
+                                <option value="peso-muerto">Peso muerto</option>
+                                <option value="zancadas">Zancadas</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label for="mensaje">Mensaje <span class="obligatorio">*</span></label>
+                        <textarea id="mensaje" name="mensaje" rows="5" cols="40" required></textarea>
+                    </div>
+                    <div class="campo">
+                        <label for="valoracion">¿Qué nota le das a la web? (0 a 10)</label>
+                        <input type="range" id="valoracion" name="valoracion" min="0" max="10" value="5">
+                    </div>
+                    <div class="campo">
+                        <input type="checkbox" id="boletin" name="boletin" value="si">
+                        <label for="boletin">Quiero recibir una rutina nueva cada mes</label>
+                    </div>
+                </fieldset>
+
+                <div class="fila-botones">
+                    <button type="submit" class="boton boton-primario"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+                    <button type="reset" class="boton boton-secundario"><i class="fa-solid fa-rotate-left"></i> Reiniciar</button>
+                </div>
+            </form>
+        </section>
     </main>
 
     <footer class="pie">
