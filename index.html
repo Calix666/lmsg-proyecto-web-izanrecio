@@ -44,7 +44,58 @@
     </header>
 
     <main>
-        <!-- CONTENIDO -->
+        <!-- Portada: imagen principal y bienvenida -->
+        <section class="portada">
+            <div class="marco-zoom">
+                <img src="img/portada.jpg" alt="Barra olímpica con discos naranjas sobre fondo oscuro" width="1200" height="500">
+            </div>
+            <h1>GymLog: tu guía para empezar en el gimnasio</h1>
+            <p class="bienvenida">
+                Bienvenido a <strong>GymLog</strong>. Aquí encontrarás los ejercicios básicos de fuerza
+                explicados paso a paso, con los músculos que trabajan y cuántas series y repeticiones
+                hacer. Está pensada para gente que empieza y no sabe por dónde coger una barra.
+            </p>
+        </section>
+
+        <!-- Tres enlaces destacados con botones -->
+        <section class="destacados">
+            <h2>Por dónde empezar</h2>
+            <div class="fila-botones">
+                <a href="paginas/contenido.html" class="boton boton-primario"><i class="fa-solid fa-dumbbell"></i> Ver ejercicios</a>
+                <a href="paginas/registro.html" class="boton boton-primario"><i class="fa-solid fa-user-plus"></i> Crear cuenta</a>
+                <a href="paginas/multimedia.html" class="boton boton-secundario"><i class="fa-solid fa-play"></i> Ver vídeos</a>
+            </div>
+        </section>
+
+        <!-- Fila de 6 pasos numerados y centrados (flexbox) -->
+        <section class="pasos">
+            <h2>Tu primer entrenamiento en 6 pasos</h2>
+            <ol id="lista-pasos">
+                <li><span class="numero">1</span> Calienta 10 minutos</li>
+                <li><span class="numero">2</span> Elige 4 ejercicios</li>
+                <li><span class="numero">3</span> Empieza con poco peso</li>
+                <li><span class="numero">4</span> Haz 3 series de 10</li>
+                <li><span class="numero">5</span> Descansa 90 segundos</li>
+                <li><span class="numero">6</span> Estira al terminar</li>
+            </ol>
+        </section>
+
+        <!-- Información lateral -->
+        <aside class="consejo">
+            <h2><i class="fa-solid fa-lightbulb"></i> Consejo del día</h2>
+            <p>La técnica va antes que el peso. Si no puedes hacer una repetición limpia, baja la carga.</p>
+        </aside>
+
+        <!-- Ventana emergente estática (en el Tema 3 se abrirá y cerrará con JavaScript) -->
+        <div class="dialogo" role="dialog" aria-labelledby="dialogo-titulo">
+            <button type="button" class="dialogo-cerrar" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+            <h2 id="dialogo-titulo">¿Primera vez por aquí?</h2>
+            <p>Crea tu cuenta gratis y guarda tu rutina para no olvidar los pesos de cada día.</p>
+            <div class="dialogo-botones">
+                <a href="paginas/registro.html" class="boton boton-primario">Registrarme</a>
+                <a href="#lista-pasos" class="boton boton-secundario">Ahora no</a>
+            </div>
+        </div>
     </main>
 
     <footer class="pie">

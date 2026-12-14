@@ -44,7 +44,85 @@
     </header>
 
     <main>
-        <!-- CONTENIDO -->
+        <h1>Sobre mí</h1>
+
+        <!-- Índice de contenidos con enlaces a anclas de esta misma página -->
+        <nav class="indice">
+            <h2>En esta página</h2>
+            <ul id="indice-sobre-mi">
+                <li><a href="#quien-soy">Quién soy</a></li>
+                <li><a href="#por-que">Por qué esta web</a></li>
+                <li><a href="#favoritos">Mis 5 ejercicios favoritos</a></li>
+                <li><a href="#aficiones">Mis aficiones</a></li>
+            </ul>
+        </nav>
+
+        <!-- Bloque de texto con imagen flotante (float + clear) -->
+        <section id="quien-soy" class="texto-flotante">
+            <h2>Quién soy</h2>
+            <img src="../img/mancuerna.png" alt="Mancuerna naranja" class="imagen-flotante" width="160" height="160">
+            <p>
+                Me llamo <strong>Izan Recio</strong> y estudio el primer curso de
+                <abbr title="Desarrollo de Aplicaciones Multiplataforma">DAM</abbr>.
+                Este año estoy aprendiendo a programar en Java y en Kotlin, y en la asignatura de
+                <abbr title="Lenguajes de Marcas y Sistemas de Gestión de Información">LMSG</abbr>
+                estoy haciendo esta web con <abbr title="HyperText Markup Language">HTML</abbr> y
+                <abbr title="Cascading Style Sheets">CSS</abbr>.
+            </p>
+            <p>
+                Me gusta entender cómo funcionan las cosas por dentro, ya sea una aplicación o un
+                ejercicio del gimnasio. Por eso <em>siempre</em> intento aprender la técnica antes de
+                subir el peso.
+            </p>
+        </section>
+
+        <section id="por-que" class="despues-flotante">
+            <h2>Por qué esta web</h2>
+            <p>
+                Elegí el gimnasio porque es algo que me interesa y porque también estoy creando
+                <strong>GymLog</strong>, una app Android para apuntar los entrenamientos. Esta web es
+                su parte informativa: explica los ejercicios que luego se registran en la app.
+            </p>
+            <blockquote cite="https://es.wikipedia.org/wiki/Arnold_Schwarzenegger">
+                <p>«La mente es el límite. Mientras la mente pueda imaginar que puedes hacer algo, puedes hacerlo.»</p>
+                <footer>— Arnold Schwarzenegger</footer>
+            </blockquote>
+        </section>
+
+        <section id="favoritos">
+            <h2>Mis 5 ejercicios favoritos</h2>
+            <ol id="top-ejercicios">
+                <li>Press de banca</li>
+                <li>Dominadas</li>
+                <li>Sentadilla</li>
+                <li>Peso muerto</li>
+                <li>Curl de bíceps</li>
+            </ol>
+        </section>
+
+        <section id="aficiones">
+            <h2>Mis aficiones</h2>
+            <ul id="lista-aficiones">
+                <li>Deporte
+                    <ul id="aficiones-deporte">
+                        <li>Gimnasio</li>
+                        <li>Correr</li>
+                    </ul>
+                </li>
+                <li>Tecnología
+                    <ul id="aficiones-tecnologia">
+                        <li>Programar apps Android</li>
+                        <li>Hackathons</li>
+                    </ul>
+                </li>
+                <li>Ocio
+                    <ul id="aficiones-ocio">
+                        <li>Videojuegos</li>
+                        <li>Música</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
     </main>
 
     <footer class="pie">
