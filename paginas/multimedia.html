@@ -44,7 +44,46 @@
     </header>
 
     <main>
-        <!-- CONTENIDO -->
+        <h1>Multimedia</h1>
+
+        <!-- Cada h2 lleva un recurso multimedia distinto -->
+        <div class="multimedia">
+            <section class="recurso">
+                <h2><i class="fa-solid fa-film"></i> Vídeo local: ritmo de las repeticiones</h2>
+                <video src="../media/repeticiones.mp4" controls width="640" height="360">
+                    Tu navegador no puede reproducir este vídeo.
+                </video>
+            </section>
+
+            <section class="recurso">
+                <h2><i class="fa-brands fa-youtube"></i> Vídeo de YouTube: técnica del press de banca</h2>
+                <iframe src="https://www.youtube.com/embed/rT7DgCr-3pg" title="Vídeo de YouTube: cómo hacer press de banca" width="560" height="315" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </section>
+
+            <section class="recurso">
+                <h2><i class="fa-solid fa-headphones"></i> Audio local: metrónomo para controlar el tempo</h2>
+                <p>Un pitido por segundo: baja el peso en 2 pitidos y súbelo en 1.</p>
+                <audio src="../media/metronomo.mp3" controls>
+                    Tu navegador no puede reproducir este audio.
+                </audio>
+            </section>
+
+            <section class="recurso">
+                <h2><i class="fa-brands fa-spotify"></i> Música para entrenar en Spotify</h2>
+                <iframe src="https://open.spotify.com/embed/playlist/7jqSrYcGROLtmgKT5DcF9y" title="Lista de Spotify: Temazos para el Gym" width="560" height="352" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </section>
+
+            <section class="recurso">
+                <h2><i class="fa-solid fa-map-location-dot"></i> Mapa: entrenar al aire libre en El Retiro</h2>
+                <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-3.6950,40.4100,-3.6750,40.4200&amp;layer=mapnik" title="Mapa del Parque del Retiro, en Madrid" width="560" height="350"></iframe>
+                <p><a href="https://www.openstreetmap.org/#map=16/40.4150/-3.6850" target="_blank" rel="noopener">Ver el mapa más grande en OpenStreetMap</a></p>
+            </section>
+
+            <section class="recurso">
+                <h2><i class="fa-solid fa-shapes"></i> Imagen SVG: grupos musculares</h2>
+                <img src="../img/grupos-musculares.svg" alt="Esquema de los grupos musculares del cuerpo" width="300" height="300">
+            </section>
+        </div>
     </main>
 
     <footer class="pie">

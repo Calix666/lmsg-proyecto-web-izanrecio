@@ -44,7 +44,70 @@
     </header>
 
     <main>
-        <!-- CONTENIDO -->
+        <h1>Galería</h1>
+        <p class="introduccion">Imágenes del gimnasio y del material. Pasa el cursor por encima para ampliarlas.</p>
+
+        <!-- Galería en rejilla (grid) con figure y figcaption -->
+        <section class="galeria">
+            <h2>Imágenes del gimnasio</h2>
+            <div class="rejilla">
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="../img/sala-pesas.jpg" alt="Sala de pesas con mancuernas en el suelo" width="800" height="533">
+                    </div>
+                    <figcaption>Sala de pesas (JPG)</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="../img/zona-cardio.jpg" alt="Zona de cardio del gimnasio" width="800" height="533">
+                    </div>
+                    <figcaption>Zona de cardio (JPG)</figcaption>
+                </figure>
+                <figure>
+                    <!-- Esta imagen es un enlace a otra página -->
+                    <a href="contenido.html#tren-superior" class="marco-zoom">
+                        <img src="../img/ejercicios/press-banca.jpg" alt="Press de banca: ir a la página de ejercicios" width="600" height="400">
+                    </a>
+                    <figcaption>Press de banca (JPG, enlace a Ejercicios)</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="../img/portada.jpg" alt="Barra olímpica con discos naranjas" width="1200" height="500">
+                    </div>
+                    <figcaption>Barra olímpica (JPG)</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom fondo-cuadros">
+                        <img src="../img/mancuerna.png" alt="Mancuerna naranja con fondo transparente" width="400" height="400">
+                    </div>
+                    <figcaption>Mancuerna (PNG con transparencia)</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="../img/disco.png" alt="Disco de pesas negro de 20 kilos" width="400" height="400">
+                    </div>
+                    <figcaption>Disco de 20 kg (PNG)</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="../img/grupos-musculares.svg" alt="Esquema de los grupos musculares del cuerpo" width="300" height="300">
+                    </div>
+                    <figcaption>Grupos musculares (SVG local)</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/dumbbell.svg" alt="Icono de una mancuerna" width="300" height="300">
+                    </div>
+                    <figcaption>Icono de mancuerna (SVG en línea). Fuente: Font Awesome, licencia CC BY 4.0</figcaption>
+                </figure>
+                <figure>
+                    <div class="marco-zoom">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/d/dd/Muybridge_race_horse_animated.gif" alt="Animación de un caballo galopando hecha con fotografías de 1878" width="300" height="200">
+                    </div>
+                    <figcaption>Estudio del movimiento de Muybridge (GIF en línea). Fuente: Wikimedia Commons, dominio público</figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
 
     <footer class="pie">
